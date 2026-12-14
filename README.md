@@ -1,68 +1,68 @@
-# 👋 ¡Hola! Soy Samuel Rodríguez
+# 👋 Hi! I'm Samuel Rodríguez
 
-🎓 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**
-💻 **Software Engineer / Backend Developer especializado en el ecosistema Java**
-📍 Madrid, España
-📬 [samuel.rodpal@gmail.com](mailto:samuel.rodpal@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/carlos-samuel-rodriguez-palomino/)
+**Backend Java Developer** | Java · Spring Boot · REST APIs
 
----
-
-## 🚀 Sobre mí
-
-Soy un desarrollador backend enfocado en la construcción de aplicaciones robustas, escalables y seguras utilizando **Java** y **Spring Boot**. Cuento con experiencia práctica en entornos web empresariales optimizando el procesamiento de datos y la persistencia.
-
-Mi enfoque actual está centrado en la adopción de buenas prácticas de ingeniería de software: **arquitecturas limpias, testing automatizado (TDD/Mockito) y automatización de infraestructura (CI/CD)**. Me apasiona diseñar APIs REST eficientes, proteger servicios mediante políticas de seguridad estrictas y optimizar los flujos de desarrollo para que el código llegue a producción con la máxima fiabilidad.
-
-Siempre buscando aprender, mejorar procesos y aportar valor en equipos técnicos dinámicos y exigentes.
+📍 Madrid, Spain  
+📬 [Email](mailto:samuel.rodpal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/carlos-samuel-rodriguez-palomino/)
 
 ---
 
-## 🛠️ Stack Tecnológico & Herramientas
+## About Me
 
-### Lenguajes y Core
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
+I'm a **Backend Java Developer with 2 years of software development experience**, primarily working with Java technologies in enterprise environments.
+
+I'm passionate about building well-structured backend applications, REST APIs, and solutions that are maintainable, secure, and efficient. My professional experience is mainly focused on Java and Java EE technologies, while I continue expanding my knowledge of the Spring ecosystem, particularly Spring Boot, Spring Security, and Spring Data JPA.
+
+This profile showcases some of my personal projects and technical experiments, where I put new technologies into practice, explore different architectures, and continue growing as a software developer.
+
+---
+
+## 🛠️ Technologies
+
+**Backend & Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-### Frameworks & Backend Ecosystem
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=spring&logoColor=white)
-![Hibernate / JPA](https://img.shields.io/badge/Hibernate%20/%20JPA-59666C?style=flat&logo=hibernate&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat&logo=thymeleaf&logoColor=white)
+**Databases**
 
-### DevOps, Testing & Herramientas
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+
+**Tools & Ecosystem**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-333333?style=flat&logo=java&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat&logo=intellij-idea&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-333333?style=flat&logo=java&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ---
 
-## 💼 Experiencia Destacada
+## 🚀 Featured Projects
 
-- **Desarrollo Backend en Entornos Web:** Diseño e implementación de aplicaciones web internas utilizando arquitecturas Java y frameworks empresariales.
-- **APIs REST Fuertes:** Construcción de endpoints seguros utilizando Spring Security, hashing de credenciales (BCrypt) y validación estricta de entrada con Jakarta Validation.
-- **Automatización de Infraestructura (CI/CD):** Creación de pipelines automatizados con GitHub Actions para ejecución limpia de builds y testing aislado mediante perfiles dinámicos en memoria.
-- **Calidad de Código:** Cobertura de lógica de negocio y servicios mediante tests unitarios con JUnit 5 y Mockito.
-- **Persistencia & Bases de Datos:** Diseño de modelos de datos, relaciones complejas, operaciones CRUD y optimización de consultas en motores relacionales como PostgreSQL.
+Some of the projects I'm working on to apply and expand my technical knowledge:
 
----
+- **[Notes API](https://github.com/CSamuelRod/bloc-notas)** — A REST API built with Spring Boot, Spring Security, and PostgreSQL. Features authentication, user management, input validation, global exception handling, and automated testing.
 
-## 📂 Repositorios Destacados
+- **[Spring Boot & Thymeleaf CRUD](https://github.com/CSamuelRod/presentacion)** — A web application for user management, built with Spring Boot, Thymeleaf, and database persistence.
 
-- 📝 **[Bloc de Notas API](https://github.com/CSamuelRod/bloc-notas)** – API REST segura (Spring Security + BCrypt) que implementa validación de DTOs (Java Records), control global de excepciones y un pipeline automatizado de **CI/CD en GitHub Actions** con perfiles de test aislados.
-- 📋 **[CRUD con Spring Boot y Thymeleaf](https://github.com/CSamuelRod/presentacion)** – Panel de gestión de datos de usuarios en Java integrado con interfaces dinámicas en HTML/CSS mediante Thymeleaf.
-- 🔐 **[Mi Espacio Web](https://csamuelrod.vercel.app/)** – Espacio personal donde expongo mis proyectos, evolución técnica y trayectoria detallada.
+- **[Personal Portfolio](https://csamuelrod.vercel.app/)** — My personal website, showcasing my projects and development journey.
 
 ---
 
-## 📫 Contacto
+## 📫 Let's Connect
 
-- 💼 **[LinkedIn](https://www.linkedin.com/in/carlos-samuel-rodriguez-palomino/)**
-- ✉️ **[Email](mailto:samuel.rodpal@gmail.com)**
+If you're interested in backend development, Java, or sharing ideas about technology, feel free to reach out:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-samuel-rodriguez-palomino/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:samuel.rodpal@gmail.com)
 
 ---
-📌 _En constante evolución en el ecosistema Java corporativo, arquitecturas de microservicios y automatización de software._
+
+*Always learning, building, and improving.*
