@@ -52,7 +52,7 @@ Some of the projects I'm working on to apply and expand my technical knowledge:
 
 - **[Spring Boot & Thymeleaf CRUD](https://github.com/CSamuelRod/presentacion)** — A web application for user management, built with Spring Boot, Thymeleaf, and database persistence.
 
-- **[Personal Portfolio](https://csamuelrod.vercel.app/)** — My personal website, showcasing my projects and development journey.
+- **[Personal Portfolio](https://csamuelrod.github.io/portfolio/)** — My personal website, showcasing my projects and development journey.
 
 ---
 
